@@ -14,7 +14,7 @@ jobs:
     steps:
       - name: Build
         id: build
-        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v18
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v19
         with:
           project-name: Umbraco.Community.SimpleTrees
           project-path: src/Umbraco.Community.SimpleTrees/Umbraco.Community.SimpleTrees.csproj
@@ -27,7 +27,7 @@ jobs:
         with:
           user: ${{ github.repository_owner }}
       - name: Release
-        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Release@v18
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Release@v19
         with:
           artifact-name: ${{ steps.build.outputs.artifact-name }}
           version: ${{ steps.build.outputs.version }}

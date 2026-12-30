@@ -1,7 +1,7 @@
 {
 	"name": "simple-trees",
 	"private": true,
-	"version": "18.0.0",
+	"version": "19.0.0",
 	"type": "module",
 	"scripts": {
 		"dev": "vite build --watch --emptyOutDir",
@@ -11,7 +11,7 @@
 	},
 	"devDependencies": {
 		"lit": "^3.3.3",
-		"@umbraco-cms/backoffice": "^18.0.0",
+		"@umbraco-cms/backoffice": "^19.0.0",
 		"typescript": "^6.0.3",
 		"vite": "^8.1.0"
 	},

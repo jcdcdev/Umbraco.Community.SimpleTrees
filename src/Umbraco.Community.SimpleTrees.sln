@@ -1,4 +1,4 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.4.33020.496
@@ -26,6 +26,10 @@ Global
 		{717C9B20-7EA6-46ED-BF1E-F265DD075549}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{717C9B20-7EA6-46ED-BF1E-F265DD075549}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{717C9B20-7EA6-46ED-BF1E-F265DD075549}.Release|Any CPU.Build.0 = Release|Any CPU
+		{778272A1-A027-4581-B2B1-3CDF1DD003D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{778272A1-A027-4581-B2B1-3CDF1DD003D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{778272A1-A027-4581-B2B1-3CDF1DD003D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{778272A1-A027-4581-B2B1-3CDF1DD003D5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -43,4 +47,6 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Umbraco.Community.SimpleTrees", "Umbraco.Community.SimpleTrees\Umbraco.Community.SimpleTrees.csproj", "{2060F159-0A7B-4484-A6C2-1995A3EF19B4}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Umbraco.Community.SimpleTrees.TestSite", "Umbraco.Community.SimpleTrees.TestSite\Umbraco.Community.SimpleTrees.TestSite.csproj", "{717C9B20-7EA6-46ED-BF1E-F265DD075549}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Umbraco.Community.SimpleTrees.Tests", "Umbraco.Community.SimpleTrees.Tests\Umbraco.Community.SimpleTrees.Tests.csproj", "{778272A1-A027-4581-B2B1-3CDF1DD003D5}"
 EndProject

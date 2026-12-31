@@ -10,6 +10,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      id-token: write
     steps:
       - name: Build
         id: build
@@ -20,10 +21,21 @@ jobs:
           npm-working-dir: src/Umbraco.Community.SimpleTrees.Client
           npm-enabled: true
           npm-version: "22.x"
+      - name: Test
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Test@v18
+        with:
+          solution-path: src/Umbraco.Community.SimpleTrees.sln
+          npm-working-dir: src/Umbraco.Community.SimpleTrees.Client
+          npm-run-command: test:integration
+      - name: NuGet login (OIDC → temp API key)
+        uses: NuGet/login@v1
+        id: login
+        with:
+          user: ${{ github.repository_owner }}
       - name: Release
         uses: jcdcdev/jcdcdev.Umbraco.GitHub.Release@v18
         with:
           artifact-name: ${{ steps.build.outputs.artifact-name }}
           version: ${{ steps.build.outputs.version }}
-          nuget-api-key: ${{ secrets.NUGET_API_KEY }}
+          nuget-api-key: ${{steps.login.outputs.NUGET_API_KEY}}
           github-token: ${{ secrets.GITHUB_TOKEN }}

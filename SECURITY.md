@@ -13,15 +13,12 @@ The following table outlines the versions of the project that are currently supp
 | [18.x](https://github.com/jcdcdev/Umbraco.Community.SimpleTrees/tree/v18) | 18 | 2027-03-25 | 2027-06-25 |
 | [19.x](https://github.com/jcdcdev/Umbraco.Community.SimpleTrees/tree/v19) | 19 | 2027-09-10 | 2027-12-10 |
 
-
 ## Unsupported Versions
 
 | Package Version | Umbraco Version | End of Life |
 |-----------------|-----------------|-------------|
 | [15.x](https://github.com/jcdcdev/Umbraco.Community.SimpleTrees/tree/v15) | 15 | 2025-11-14 |
 | [16.x](https://github.com/jcdcdev/Umbraco.Community.SimpleTrees/tree/v16) | 16 | 2026-06-12 |
-
-
 
 ## Future Support
 

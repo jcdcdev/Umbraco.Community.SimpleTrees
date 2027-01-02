@@ -1,4 +1,4 @@
-﻿using Umbraco.Cms.Core.Models;
+using Umbraco.Cms.Core.Models;
 using Umbraco.Community.SimpleTrees.Core.Models;
 
 namespace Umbraco.Community.SimpleTrees.TestSite.Trees;
@@ -9,8 +9,8 @@ public class MyTree(ISimpleTreeContext context) : SimpleTree(context)
     {
         var data = new List<ISimpleTreeItem>
         {
-            CreateRootItem("James", Guid.NewGuid().ToString(), "icon-user"),
-            CreateRootItem("Tim", Guid.NewGuid().ToString(), "icon-user"),
+            CreateRootItem("James", "james", "icon-user"),
+            CreateRootItem("Tim", "tim", "icon-user"),
         };
 
         return Task.FromResult(new PagedModel<ISimpleTreeItem>(data.Count, data));

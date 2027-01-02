@@ -7,10 +7,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build
-        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v18
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v19
         with:
           project-name: Umbraco.Community.SimpleTrees
           project-path: src/Umbraco.Community.SimpleTrees/Umbraco.Community.SimpleTrees.csproj
           npm-working-dir: src/Umbraco.Community.SimpleTrees.Client
           npm-enabled: true
           npm-version: "22.x"
+      - name: Test
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Test@v19
+        with:
+          solution-path: src/Umbraco.Community.SimpleTrees.sln
+          npm-working-dir: src/Umbraco.Community.SimpleTrees.Client
+          npm-run-command: test:integration
